@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "author": "vinoth kanna",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-mega", "id": "mega", "top": 67.8, "left": -70.8, "attrs": {} },
+    {
+      "type": "wokwi-max7219-matrix",
+      "id": "matrix1",
+      "top": -105,
+      "left": -30.96,
+      "attrs": { "chain": "4" }
+    },
+    {
+      "type": "wokwi-max7219-matrix",
+      "id": "matrix2",
+      "top": -28.2,
+      "left": -30.96,
+      "attrs": { "chain": "4" }
+    }
+  ],
+  "connections": [
+    [ "mega:5V", "matrix1:V+", "red", [ "v45.3", "h338.3", "v-355.2" ] ],
+    [ "mega:GND.2", "matrix1:GND", "black", [ "v35.7", "h309.35", "v-326.4", "h9.6" ] ],
+    [ "mega:53", "matrix1:DIN", "green", [ "v1.1", "h93.4", "v-259.2" ] ],
+    [ "matrix1:CS", "mega:52", "purple", [ "h76.8", "v67.2", "h-96", "v182.4" ] ],
+    [ "matrix1:CLK", "mega:22", "yellow", [ "h67.2", "v38.4", "h-76.8" ] ],
+    [ "mega:5V", "matrix2:V+", "red", [ "v64.5", "h290.3", "v-336", "h-76.8" ] ],
+    [ "mega:GND.2", "matrix2:GND", "black", [ "v26.1", "h251.75", "v-278.4" ] ],
+    [ "mega:37", "matrix2:DIN", "green", [ "v1.3", "h35.8", "v-134.4" ] ],
+    [ "mega:36", "matrix2:CS", "green", [ "v1.3", "h-21.4", "v-96", "h48", "v-38.4" ] ],
+    [ "mega:0", "matrix2:CLK", "green", [ "v-19.2", "h139.7", "v-28.8" ] ]
+  ],
+  "dependencies": {}
+}
